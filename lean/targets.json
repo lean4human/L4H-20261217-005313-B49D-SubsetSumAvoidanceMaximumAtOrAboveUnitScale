@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-005313-B49D-SubsetSumAvoidanceMaximumAtOrAboveUnitScale",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "c638325e57ef2b0611e47075c4b36098c7cd4be79937cc67d2893b5752fe35c3",
+      "source": {
+        "revision": "9166ad07acac051a986b1cd1670fddb26dff4422",
+        "path": "README.md",
+        "sha256": "2150d9eaa6657b4eeb84af7f795ab7bea9dc1b30edd4db1b5002eee8a0387e70",
+        "authors": [
+          "Principia Math"
+        ],
+        "locator": "Theorem 1(2), PDF p. 1, exact value for every positive index at or above unit scale and its limit. The proof on PDF p. 3 gives the upper bound and an attaining set.",
+        "prior_credit": "Erdős and Graham posed the original extremal question. StijnC described the complementary-pair argument on the problem forum in 2025. Principia Math records the exact integer formula and the asymptotic consequence."
+      },
+      "reading": {
+        "en": {
+          "statement": "For fixed $c>0$ and each positive integer $n$, let $f_c(n)$ be the maximum of $|A|$ over all sets $A\\subseteq\\{1,\\ldots,\\lfloor cn\\rfloor\\}$ such that $\\sum_{a\\in B}a\\ne n$ for every subset $B\\subseteq A$.\n\nThe maximum is given by the exact formula\n$$f_c(n)=\\lfloor cn\\rfloor-\\left\\lceil\\frac{n}{2}\\right\\rceil.$$\nIn particular, $f_c(n)/n\\to c-\\frac12$ as $n\\to\\infty$.",
+          "title": "Exact maximum for avoiding a prescribed subset sum at or above unit scale",
+          "value": "An exact maximum settles this range at every positive index and implies the leading asymptotic coefficient."
+        },
+        "zh": {
+          "statement": "固定 $c>0$。对每个正整数 $n$，令 $f_c(n)$ 为所有满足下列条件的集合 $A$ 的基数最大值。$A\\subseteq\\{1,\\ldots,\\lfloor cn\\rfloor\\}$，且对每个子集 $B\\subseteq A$ 都有 $\\sum_{a\\in B}a\\ne n$。\n\n最大基数的精确公式为\n$$f_c(n)=\\lfloor cn\\rfloor-\\left\\lceil\\frac{n}{2}\\right\\rceil.$$\n因此，当 $n\\to\\infty$ 时，$f_c(n)/n\\to c-\\frac12$。",
+          "title": "缩放参数至少为一时，避开指定子集和的最大基数",
+          "value": "精确等式给出这一参数范围内每个正整数对应的最大基数，并确定渐近主项。"
+        }
+      }
+    }
+  }
 }
